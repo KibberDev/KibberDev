@@ -13,7 +13,7 @@
 <!--![Discord Shield](https://discordapp.com/api/guilds/807719549075980308/widget.png?style=shield)-->
 
 ## 📌Sobre mi 
-- 📲 Estudiante de DAM.<br>
+- 📲 Recién titulado en DAM.<br>
 - Apasionado por el mundo de la informática desde pequeño;
 finalmente me aventuré a dar el paso y cambiar de sector 
 para dedicarme en exclusiva al desarrollo de software.
