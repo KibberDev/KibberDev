@@ -1,52 +1,143 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0b3d5c,100:00e5aa&height=220&section=header&text=Oscar%20G%C3%B3mez&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Desarrollador%20de%20software%20junior%20%C2%B7%20Madrid&descSize=20&descAlignY=58" width="100%" alt="Oscar Gómez, desarrollador de software junior" />
+
 <div align="center">
-<h1 align="center">Hola, soy <a href="https://KibberDev.dev">Oscar Gómez</a> 👋</h1>
+
+<a href="https://github.com/KibberDev">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=00E5AA&center=true&vCenter=true&width=640&lines=Desarrollador+de+software+junior;Java+%C2%B7+SQL+%C2%B7+Kotlin+%C2%B7+Python;De+las+escrituras+notariales+al+c%C3%B3digo;Ahora+mismo%3A+aprendiendo+Spring+Boot" alt="Desarrollador de software junior · Java · SQL · Kotlin · Python · De las escrituras notariales al código · Ahora mismo: aprendiendo Spring Boot" />
+</a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/osgomezoliver/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://psicoemoc.es"><img src="https://img.shields.io/badge/Web_en_producción-psicoemoc.es-00E5AA?style=for-the-badge&logo=astro&logoColor=white" alt="Web en producción: psicoemoc.es" /></a>
+<img src="https://komarev.com/ghpvc/?username=KibberDev&label=visitas&color=0b3d5c&style=for-the-badge" alt="Visitas al perfil" />
+
 </div>
 
-
-<h2 align="center">🚀 Desarrollo de Aplicaciones Multiplataforma (DAM) | 📱 Android & Kotlin | Java ☕ & Python 🐍</h2>
-
-
-
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UC9LJuM1MewphA0i3iLD-bLg?style=social)](https://www.youtube.com/channel/UC9LJuM1MewphA0i3iLD-bLg?sub_confirmation=1)
-<!--[![Twitch Status](https://img.shields.io/twitch/status/aristidevs?style=social)](https://www.twitch.tv/aristidevs)-->
-[![GitHub followers](https://img.shields.io/github/followers/KibberDev?style=social)](https://github.com/KibberDev)
-<!--![Discord Shield](https://discordapp.com/api/guilds/807719549075980308/widget.png?style=shield)-->
-
-## 📌Sobre mi 
-- 📲 Recién titulado en DAM.<br>
-- Apasionado por el mundo de la informática desde pequeño;
-finalmente me aventuré a dar el paso y cambiar de sector 
-para dedicarme en exclusiva al desarrollo de software.
-Cambiando los documentos jurídicos por infinitas líneas de código.
-<br>
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Battle.net](https://img.shields.io/badge/battle.net-%2300AEFF.svg?style=for-the-badge&logo=battle.net&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)![Spring Boot](https://img.shields.io/badge/springboot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)![SQLite](https://img.shields.io/badge/sqlite-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white)![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)![JavaFX](https://img.shields.io/badge/javafx-%23DD0031.svg?style=for-the-badge&logo=openjdk&logoColor=white)![Android Studio](https://img.shields.io/badge/android%20studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=KibberDev&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=KibberDev&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=KibberDev&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=KibberDev&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-## ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=KibberDev&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
- Recomendaciones <a href="https://aristi.dev">Aristidev:
-- 🎥 Te enseño a programar apps en [Youtube](https://youtube.com/aristidevs?sub_confirmation=1) (+62k subs)
-- ✏️ Y por escrito en [CursoKotlin](https://cursokotlin.com)
-- 📗 Autor del libro [Iniciación a Android en Kotlin. Casos prácticos](https://www.paraninfo.es/catalogo/9788428340922/iniciacion-a-android-en-kotlin--casos-practicos)
-
 ---
-[![](https://visitcount.itsvg.in/api?id=KibberDev&icon=0&color=8)](https://visitcount.itsvg.in)
 
+## 👨‍💻 Sobre mí
 
+```java
+public class Oscar extends Desarrollador {
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+    private final String ubicacion = "Madrid, España";
+
+    private final String[] formacion = {
+        "Máster en Data Science e Inteligencia Artificial · EBIS · 2026",
+        "CFGS Desarrollo de Aplicaciones Multiplataforma · 2025",
+        "Grado en Derecho · Universidad Complutense de Madrid"
+    };
+
+    private final int añosEnElSectorHipotecario = 7;
+    private final String aprendiendoAhora = "Spring Boot";
+    private final String superpoder = "Entender el negocio antes de escribir la primera línea";
+
+    public String busco() {
+        return "Mi primer puesto como desarrollador backend";
+    }
+}
+```
+
+Llevo siete años entre escrituras, notarías y registros de la propiedad, y la informática me ha gustado desde pequeño. En 2023 di el paso: hice DAM, después un máster en Data Science e IA, y hoy construyo software para problemas reales, incluidas las herramientas con las que automatizo mi propio trabajo.
+
+## 🧭 Mi camino
+
+<div align="center">
+
+`⚖️ Derecho` ➜ `🏦 7 años en el sector hipotecario` ➜ `📱 DAM` ➜ `🤖 Máster en Data Science e IA` ➜ `☕ Backend con Java`
+
+</div>
+
+## 🛠️ Tecnología
+
+<div align="center">
+
+**Mi base**
+
+<img src="https://skillicons.dev/icons?i=java,kotlin,python,mysql,postgres,git,github,docker&perline=8" alt="Java, Kotlin, Python, MySQL, PostgreSQL, Git, GitHub, Docker" />
+
+**También he trabajado con**
+
+<img src="https://skillicons.dev/icons?i=androidstudio,firebase,html,css,ts,astro,nextjs,vscode,idea&perline=9" alt="Android Studio, Firebase, HTML, CSS, TypeScript, Astro, Next.js, VS Code, IntelliJ" />
+
+**Aprendiendo ahora** 🌱
+
+<img src="https://skillicons.dev/icons?i=spring&perline=1" alt="Spring Boot" />
+
+</div>
+
+## 🚀 Proyectos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 Psicoemoc
+**Web en producción** para un gabinete de psicología con consultas en Madrid y Alcalá de Henares.
+
+Sustituí su WordPress por un sitio a medida con más de 100 páginas, lo migré a su dominio sin perder las direcciones antiguas y tiene un blog que se redacta y publica solo cada lunes.
+
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+👉 **[psicoemoc.es](https://psicoemoc.es)**
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 ConneX
+**App Android** para buscar empleo deslizando el dedo: trabajadores y empresas hacen *match* como en una app de citas.
+
+Registro con Google, validación de CIF, filtros por sector, provincia y salario, y tarjetas que siguen al dedo. Mi proyecto final de DAM.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+👉 **[Ver el código](https://github.com/KibberDev/ConneX)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ Previsión de demanda eléctrica
+**Trabajo de fin de máster**, en equipo: predecir la demanda eléctrica de los tres días siguientes.
+
+El modelo final (LightGBM) se equivoca de media un **2,2 %**, por debajo del objetivo del 3 %, validado como en la vida real: entrenando siempre con el pasado para predecir el futuro.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚧 API REST con Spring Boot
+**En construcción.** Lo estoy programando ahora, a mano y paso a paso, para dominar el backend en Java: endpoints REST, base de datos con JPA, tests y Docker.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+👉 *Muy pronto en este perfil*
+
+</td>
+</tr>
+</table>
+
+## 🐍 Mi actividad
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KibberDev/KibberDev/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/KibberDev/KibberDev/output/github-snake.svg" alt="Serpiente que se come mis contribuciones de GitHub" />
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5aa,45:0b3d5c,100:0d1117&height=120&section=footer" width="100%" alt="" />
